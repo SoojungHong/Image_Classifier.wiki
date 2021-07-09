@@ -2,7 +2,7 @@
 https://medium.com/bitgrit-data-science-publication/building-an-image-classification-model-with-pytorch-from-scratch-f10452073212
 
 
-[2]
+[2] models and training image sources
 https://www.fritz.ai/image-recognition/
 
 
