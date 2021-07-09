@@ -3,6 +3,7 @@ https://medium.com/bitgrit-data-science-publication/building-an-image-classifica
 
 
 [2] models and training image sources
+
 https://www.fritz.ai/image-recognition/
 
 
